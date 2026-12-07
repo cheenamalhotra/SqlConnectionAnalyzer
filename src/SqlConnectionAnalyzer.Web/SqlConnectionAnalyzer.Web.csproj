@@ -12,6 +12,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="8.0.0" />
     <ProjectReference Include="..\SqlConnectionAnalyzer.Core\SqlConnectionAnalyzer.Core.csproj" />
   </ItemGroup>
 
